@@ -1,0 +1,6 @@
+test/
+shots/
+NOTES.md
+js/debug.js
+*.log
+.DS_Store

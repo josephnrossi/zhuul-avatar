@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Limb of the Womb">
+<meta name="theme-color" content="#12050d">
+<title>Zhu'ul-Kesh: Limb of the Womb</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<canvas id="hud"></canvas>
+<div id="touch"></div>
+<div id="hudroot" hidden>
+  <div id="bars">
+    <div class="bar" id="mdc"><em>M.D.C.</em><i></i><span></span></div>
+    <div class="bar" id="ppe"><em>P.P.E.</em><i></i><span></span></div>
+    <div class="bar" id="isp"><em>I.S.P.</em><i></i><span></span></div>
+    <div id="form"></div>
+  </div>
+  <div id="obj"></div>
+  <div id="msgs"></div>
+  <button id="pauseBtn" aria-label="Pause">❚❚</button>
+  <div id="btns"></div>
+</div>
+<div id="ver"></div>
+<div id="wheel" hidden></div>
+<div id="screen" hidden></div>
+<div id="rotate"><div>Turn your iPhone sideways</div></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
